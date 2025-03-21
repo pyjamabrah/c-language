@@ -1,0 +1,12 @@
+1. On giving the command to enter into debug mode, 
+gdb-multiarch main.elf -ex "target remote localhost:1234" -ex "break _start" -ex "continue" -q
+ timeout occurs: 
+
+Reading symbols from main.elf...
+localhost:1234: Connection timed out.
+Breakpoint 1 at 0x80000000: file assembly.s, line 2.
+The program is not being run.
+
+2. Can QEMU be used for ARM instruction set? Let's assume,  codespace is not available and environment is Windows OS.If QEMU is required to perform the same steps for an ARM processor, what needs to be done? Please advise?
+
+3. Convesion to raw binary from elf (xxd -e -c 4 -g 4 main.bin) . Does this mean, in embedded industry, release images should always be in .bin format and debug images in .elf format?
